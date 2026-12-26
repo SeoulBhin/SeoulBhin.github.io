@@ -60,7 +60,7 @@ function work(w, i) {
   if (w.post && !post) console.warn(`${w.name}: 제목에 "${w.post}" 가 든 글이 없음`);
   const main = w.open ?? (post && postUrl(post)) ?? `${site.github}/${w.code}`;
   const links = [
-    w.open && `<a class="btn" href="${w.open}">열어 보기<span class="sr"> ${esc(w.name)}</span></a>`,
+    w.open && `<a class="btn" href="${w.open}">${esc(w.openLabel ?? "열어 보기")}<span class="sr"> ${esc(w.name)}</span></a>`,
     post && `<a href="${postUrl(post)}">만든 과정<span class="sr"> ${esc(w.name)}</span></a>`,
     w.code && `<a href="${site.github}/${w.code}">코드<span class="sr"> ${esc(w.name)}</span></a>`,
   ].filter(Boolean);
