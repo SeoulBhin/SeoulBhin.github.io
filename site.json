@@ -87,12 +87,12 @@
     }
   ],
   "certs": [
-    {"name": "생성형 인공지능 소개", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30616897"},
-    {"name": "차세대 AI: 챗봇을 넘어서", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30616991"},
-    {"name": "인공지능 세대: 기초 개념 이해하기", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617058"},
-    {"name": "Gen AI: 환경을 탐색하세요", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617124"},
-    {"name": "Gen AI 앱: 업무 방식을 혁신하세요", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617156"},
-    {"name": "Gen AI 에이전트: 조직을 혁신하세요", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617179"},
+    {"name": "Introduction to Generative AI", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30616897"},
+    {"name": "Gen AI: Beyond the Chatbot", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30616991"},
+    {"name": "Gen AI: Unlock Foundational Concepts", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617058"},
+    {"name": "Gen AI: Navigate the Landscape", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617124"},
+    {"name": "Gen AI Apps: Transform Your Work", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617156"},
+    {"name": "Gen AI Agents: Transform Your Organization", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617179"},
     {"name": "AI capabilities and limitations", "by": "Claude Academy", "url": "https://academy.claude.com/verify/a3bd61df39c6fc685d774de5f04bf5a2"}
   ]
 }
