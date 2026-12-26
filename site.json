@@ -1,0 +1,98 @@
+{
+  "name": "김경빈",
+  "description": "김경빈의 작품과 글. 떠올린 걸 직접 만듭니다",
+  "url": "https://seoulbhin.github.io/",
+  "velog": "ahrrhks",
+  "github": "https://github.com/SeoulBhin",
+  "studio": { "title": "상상 공작소", "lead": "떠올린 걸 직접 만듭니다", "series": "상상 공작소" },
+  "bigWorks": 4,
+  "visibleWorks": 9,
+  "works": [
+    {
+      "name": "엑셀 합치기",
+      "text": "모양이 다른 엑셀과 CSV를 한 표로 합칩니다. 애매한 값은 고치지 않고 사람에게 넘깁니다",
+      "tech": "React, TypeScript. 예시 10,003행에서 틀린 칸 0",
+      "image": "excel-merge", "color": "#dfeae2",
+      "open": "https://seoulbhin.github.io/excel-merge/",
+      "post": "엑셀 10개를", "code": "excel-merge"
+    },
+    {
+      "name": "skill-gate",
+      "text": "남이 만든 AI 스킬을 설치하기 전에 붙여넣으면 위험한 줄을 찾아 줍니다",
+      "tech": "TypeScript. AI 없이 규칙으로 검사, 글은 밖으로 안 나감",
+      "image": "skill-gate", "color": "#ecebe8",
+      "open": "https://seoulbhin.github.io/skill-gate/",
+      "post": "위험한 줄을", "code": "skill-gate"
+    },
+    {
+      "name": "쉼표(주)",
+      "text": "취업 준비하다 지치면 출근해서 쉬어 가는 3D 가상 회사입니다. 커피를 내리고 옥상에 올라갈 수 있습니다",
+      "tech": "Three.js. 3D 모델 파일 없이 전부 코드로 제작",
+      "image": "comma-office", "color": "#cfe3f1",
+      "open": "https://seoulbhin.github.io/comma-office/",
+      "post": "가상 회사를", "code": "comma-office"
+    },
+    {
+      "name": "DEV 공모전",
+      "text": "공모전 사이트 5곳을 매일 돌며 개발자가 나갈 만한 대회만 모아 마감 순서로 보여 줍니다",
+      "tech": "Next.js, Python. 수집부터 배포까지 매일 자동",
+      "image": "contest", "color": "#e6e2ee",
+      "open": "https://seoulbhin.github.io/contest/",
+      "code": "contest"
+    },
+    {
+      "name": "획",
+      "text": "내 PC에 깔린 폰트를 내 문장으로 한눈에 봅니다",
+      "tech": "React. 브라우저에서 폰트 파일을 직접 분석",
+      "image": "hoek", "color": "#f3ead6",
+      "open": "https://seoulbhin.github.io/hoek/",
+      "post": "내 컴퓨터 폰트를", "code": "hoek"
+    },
+    {
+      "name": "한 장 스튜디오",
+      "text": "제품 사진 한 장을 돌려 보는 3D 병으로 만들고 광고 사진까지 뽑습니다",
+      "tech": "React, Three.js",
+      "image": "one-photo-studio", "color": "#dce3d3",
+      "post": "사진 한 장을 돌려", "code": "one-photo-studio"
+    }
+  ],
+  "fullSeries": 4,
+  "titlesPerSeries": 3,
+  "series": [
+    { "name": "실무 자동화 만들기", "text": "실무에서 매일 손이 가는 일을 에이전트로 줄이는 글" },
+    { "name": "한 장 스튜디오 개발일지", "text": "제품 사진 한 장으로 3D 병과 광고 사진 만들기" },
+    { "name": "획 개발일지", "text": "폰트 미리보기 웹과 손글씨 폰트 만들기" },
+    { "name": "AI 에이전트로 블로그 자동화", "text": "블로그 3개를 반자동으로 굴리는 구조" }
+  ],
+  "projects": [
+    {
+      "name": "SyncFlow", "role": "졸업 프로젝트, 5명 중 팀장",
+      "text": "AI가 회의에 참여하는 협업 도구. 음성 회의, 실시간 문서, 작업 관리를 한곳에서 합니다",
+      "did": "회의 음성 인식과 자막, 회의록과 문서를 찾아 답하는 AI를 맡음",
+      "image": "syncflow",
+      "videos": [{ "id": "e9ugWsnZfCU", "label": "시연 2분 39초" }]
+    },
+    {
+      "name": "와챠웃", "role": "캡스톤 디자인, 5명 중 팀장",
+      "text": "고장 난 가로등이나 부서진 보도블록을 사진으로 알리는 동네 커뮤니티",
+      "did": "서버와 무중단 배포, 사진 속 얼굴과 번호판 자동 가리기를 맡음",
+      "image": "watchout",
+      "videos": [{ "id": "jusBbQ_AtHY", "label": "시연 3분 5초" }, { "id": "0GtK00VrURM", "label": "무중단 배포 2분 7초" }]
+    },
+    {
+      "name": "WeatherDay", "role": "개인 프로젝트, 2025년 6월",
+      "text": "오늘과 5일 날씨를 보여 주는 웹",
+      "image": "weatherday",
+      "videos": [{ "id": "GoaIiiSZ9k4", "label": "시연 1분 40초" }]
+    }
+  ],
+  "certs": [
+    {"name": "생성형 인공지능 소개", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30616897"},
+    {"name": "차세대 AI: 챗봇을 넘어서", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30616991"},
+    {"name": "인공지능 세대: 기초 개념 이해하기", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617058"},
+    {"name": "Gen AI: 환경을 탐색하세요", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617124"},
+    {"name": "Gen AI 앱: 업무 방식을 혁신하세요", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617156"},
+    {"name": "Gen AI 에이전트: 조직을 혁신하세요", "by": "Google Cloud", "url": "https://www.skills.google/public_profiles/29247021-1add-4abe-ab5a-d50c8b78f3ad/badges/30617179"},
+    {"name": "AI capabilities and limitations", "by": "Claude Academy", "url": "https://academy.claude.com/verify/a3bd61df39c6fc685d774de5f04bf5a2"}
+  ]
+}
